@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0048/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附録贈何點詩據逯欽立輯本頁輯惜哉何居士薄暮遘荒淫梁書何點傳
+  hash: sha256:6342f535130ff2ba2c0403cea71ec0ea484693a44a39280b314662084a07c60c
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0048_CHANT_003-1a.1-h}
+metadata:
+  title: 張長史集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0048.xml
+hash: sha256:82a8df50eb2a1368679b729737a72ab6b968ac8fe95c44ccd9d41bbe8f0e63a4

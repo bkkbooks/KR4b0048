@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0048/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷一白日歌序曰懸象著明莫大於日月而彼日月不能不謝固知無準衰為盛之終盛為衰之始故為白日歌白日白日舒天昭暉數窮則盡盛滿則衰樂府詩集八十六詩紀六十二簫史曲引響猶天外吟聲似地中戴勝噪落景龍噴清霄風樂府詩集五十一詩紀六十二憂旦吟憂旦吟鳴琴當春夜春夜當鳴琴羈人不及樂何似千里心樂府詩集七十六詩紀六十二別詩白雲山上盡清風松下歇欲識離人悲孤臺見明月類聚二十九初學記十八詩紀六十二
+  hash: sha256:f0c64642b420c26067a7a46e33ddd5c50912813f87dbc608965b1b2868841359
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0048_CHANT_001-1a.1-h}
+metadata:
+  title: 張長史集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0048.xml
+hash: sha256:018538e7ef7a8d653de3bb4c9d1542e033f495a4deb730901e559dac8999f613

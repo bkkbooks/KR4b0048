@@ -1,0 +1,29 @@
+canonical_identifier: bkk:krp/KR4b0048/bkk/v1/markers/3
+seq: 3
+markers:
+  front: []
+  body:
+  - {type: substitution, offset: 1, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: xml-element, offset: 2, content: '', id: KR4b0048_CHANT_003-bkkxmlele1, name: p, role: open}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR4b0048_CHANT_003-1a.1}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR4b0048_CHANT_003-1a.2}
+  - {type: punctuation, offset: 2, content: 《, id: KR4b0048_CHANT_003-bkkpn1}
+  - {type: punctuation, offset: 6, content: 》, id: KR4b0048_CHANT_003-bkkpn2}
+  - {type: punctuation, offset: 7, content: 《, id: KR4b0048_CHANT_003-bkkpn3}
+  - {type: punctuation, offset: 12, content: 》, id: KR4b0048_CHANT_003-bkkpn4}
+  - {type: punctuation, offset: 14, content: ：, id: KR4b0048_CHANT_003-bkkpn5}
+  - {type: xml-element, offset: 14, content: '', id: KR4b0048_CHANT_003-bkkxmlele2, name: p, role: close}
+  - {type: xml-element, offset: 14, content: '', id: KR4b0048_CHANT_003-bkkxmlele3, name: p, role: open}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR4b0048_CHANT_003-1a.3}
+  - {type: punctuation, offset: 19, content: ，, id: KR4b0048_CHANT_003-bkkpn6}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR4b0048_CHANT_003-1a.4}
+  - {type: punctuation, offset: 24, content: 。, id: KR4b0048_CHANT_003-bkkpn7}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR4b0048_CHANT_003-1a.5}
+  - {type: punctuation, offset: 24, content: ○, id: KR4b0048_CHANT_003-bkkpn8}
+  - {type: punctuation, offset: 24, content: 《, id: KR4b0048_CHANT_003-bkkpn9}
+  - {type: punctuation, offset: 26, content: ‧, id: KR4b0048_CHANT_003-bkkpn10}
+  - {type: punctuation, offset: 29, content: 》, id: KR4b0048_CHANT_003-bkkpn11}
+  - {type: punctuation, offset: 29, content: 。, id: KR4b0048_CHANT_003-bkkpn12}
+  - {type: xml-element, offset: 29, content: '', id: KR4b0048_CHANT_003-bkkxmlele4, name: p, role: close}
+  back: []
+hash: sha256:f286d7cef3b02b2cdde768c029993bd6ea705ff0e27ce1b3b416cda1603e251b

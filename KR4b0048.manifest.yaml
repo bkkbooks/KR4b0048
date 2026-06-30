@@ -1,0 +1,61 @@
+canonical_identifier: bkk:krp/KR4b0048/v1
+canonical_location: https://kanripo.org/bkk/KR4b0048/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 張長史集二卷
+  identifiers:
+    krp: KR4b0048
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0048.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0048_001.yaml, hash: 'sha256:018538e7ef7a8d653de3bb4c9d1542e033f495a4deb730901e559dac8999f613'}
+  - {seq: 2, filename: KR4b0048_002.yaml, hash: 'sha256:dcb5312fbedc9b05ae1e6d7b287a5793159b1d2b354a28002d476ab6c029c7c4'}
+  - {seq: 3, filename: KR4b0048_003.yaml, hash: 'sha256:82a8df50eb2a1368679b729737a72ab6b968ac8fe95c44ccd9d41bbe8f0e63a4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0048_001.markers.yaml, hash: 'sha256:f4ac9486ba67868f9220a6fbce9764a21eeae134c50caae15c3cfeb191548f66'}
+  - {seq: 2, role: markers, filename: assets/KR4b0048_002.markers.yaml, hash: 'sha256:fd6e41cf50f0ed121a108cccb95bbbbff12305b4e566eb0fdfd1c67963ef6d2a'}
+  - {seq: 3, role: markers, filename: assets/KR4b0048_003.markers.yaml, hash: 'sha256:f286d7cef3b02b2cdde768c029993bd6ea705ff0e27ce1b3b416cda1603e251b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0048_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 181
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0048_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4295
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0048_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 29
+  label: 附錄
+  type: section
+  level: 1
+hash: sha256:7f5f2e213c86d3102190cba2e79c8fbc31a0004350606337fe942389372d238c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
